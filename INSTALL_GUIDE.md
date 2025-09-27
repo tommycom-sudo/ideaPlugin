@@ -4,7 +4,7 @@
 
 ### 1. 安装必要工具
 - 确保安装了 **Java 17+**（已安装 ✅）
-- 下载并安装 [Gradle](https://gradle.org/install/) 或使用IDE内置的Gradle
+- 下载并安装 [Gradle](https://gradle.org/install/) 8.4(不要用9.1)或使用IDE内置的Gradle
 
 ### 2. 构建插件
 在项目根目录执行：
@@ -100,7 +100,11 @@ A: 查看IDEA的Event Log，通常会显示具体错误信息
 - 插件兼容IDEA 2023.2+版本
 - 首次构建可能需要下载依赖，请保持网络连接
 - 如遇问题可查看 `build/` 目录下的日志文件
-
+- 下载https://github.com/gradle/gradle/raw/v8.4.0/gradle/wrapper/gradle-wrapper.jar 放到.\gradle\warpper
+- 下载https://services.gradle.org/distributions/gradle-8.4-bin.zip 放在C:\Users\tq\.gradle\wrapper\dists\gradle-8.4-bin\1w5dpkrfk8irigvoxmyhowfim
+- 两个文件的协作：
+  gradle-wrapper.jar: 执行器，负责下载和启动指定版本的Gradle
+  gradle-wrapper.properties: 配置文件，告诉执行器下载哪个版本
 ---
 
 Happy Coding! 🎉
