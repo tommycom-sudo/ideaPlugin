@@ -29,7 +29,7 @@ tasks {
 
     patchPluginXml {
         sinceBuild.set("232")
-        untilBuild.set("242.*")
+        untilBuild.set("253.*")  // 支持到2025.3版本
     }
 
     signPlugin {
